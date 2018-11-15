@@ -1,4 +1,4 @@
-`EXEC sp_addlinkedserver
+<pre><code>EXEC sp_addlinkedserver
 @server='bieming',--被访问的服务器别名（习惯上直接使用目标服务器IP，或取个别名如：JOY）
 @srvproduct='',
 @provider='SQLOLEDB',
@@ -9,4 +9,4 @@ EXEC sp_addlinkedsrvlogin
 'false',
 NULL,
 'uid', --帐号
-'pwd' --密码`
+'pwd' --密码</code></pre>
